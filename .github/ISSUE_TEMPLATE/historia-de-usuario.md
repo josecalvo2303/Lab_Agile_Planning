@@ -1,3 +1,11 @@
+---
+name: Historia de usuario
+about: Plantilla para crear una historia de usuario
+title: ''
+labels: ''
+assignees: ''
+---
+ 
  **As a** [role]  
  **I need** [function]  
  **So that** [benefit]  
